@@ -1,0 +1,10 @@
+# Pastas de cache e importação da Godot (v4.x e v3.x)
+.godot/
+.import/
+
+# Configurações locais de exportação (podem conter senhas/chaves)
+export_presets.cfg
+
+# Arquivos temporários do SO
+.DS_Store
+Thumbs.db
